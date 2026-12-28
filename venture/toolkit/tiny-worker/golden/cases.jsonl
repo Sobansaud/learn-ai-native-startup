@@ -1,0 +1,20 @@
+{"id":"c01","kind":"common","held_out":false,"bank_line":"METRO FLOUR SUPPLY 4,250.00 DR","expected":"5100","notes":"AI-drafted (review & confirm): Ingredients & Raw Materials."}
+{"id":"c02","kind":"common","held_out":false,"bank_line":"CITY ELECTRIC CO 680.50 DR","expected":"6200","notes":"AI-drafted (review & confirm): Utilities."}
+{"id":"c03","kind":"common","held_out":false,"bank_line":"PAPERBAG CO PACKAGING 315.00 DR","expected":"5200","notes":"AI-drafted (review & confirm): Packaging Supplies."}
+{"id":"c04","kind":"common","held_out":false,"bank_line":"MAIN ST PROPERTY RENT 2,400.00 DR","expected":"6100","notes":"AI-drafted (review & confirm): Rent & Occupancy."}
+{"id":"c05","kind":"common","held_out":false,"bank_line":"GUSTO PAYROLL RUN 6,820.00 DR","expected":"6300","notes":"AI-drafted (review & confirm): Wages & Payroll."}
+{"id":"c06","kind":"common","held_out":false,"bank_line":"SQUARE MERCHANT FEE 48.20 DR","expected":"6600","notes":"AI-drafted (review & confirm): Bank & Merchant Fees."}
+{"id":"c07","kind":"common","held_out":false,"bank_line":"VALLEY DAIRY BUTTER 910.00 DR","expected":"5100","notes":"AI-drafted (review & confirm): Ingredients & Raw Materials."}
+{"id":"c08","kind":"common","held_out":false,"bank_line":"SUNSET NATURAL GAS 540.75 DR","expected":"6200","notes":"AI-drafted (review & confirm): Utilities."}
+{"id":"c09","kind":"common","held_out":false,"bank_line":"QUICKPRINT FLYERS 195.00 DR","expected":"6500","notes":"AI-drafted (review & confirm): Marketing & Advertising."}
+{"id":"c10","kind":"common","held_out":false,"bank_line":"OVEN TECH SERVICING 320.00 DR","expected":"6400","notes":"AI-drafted (review & confirm): Equipment Repairs & Maintenance."}
+{"id":"c11","kind":"common","held_out":false,"bank_line":"GOLDEN SUGAR WHOLESALE 410.00 DR","expected":"5100","notes":"AI-drafted (review & confirm): Ingredients & Raw Materials."}
+{"id":"c12","kind":"common","held_out":false,"bank_line":"FIBERNET SHOP INTERNET 79.99 DR","expected":"6200","notes":"AI-drafted (review & confirm): Utilities."}
+{"id":"c13","kind":"common","held_out":true,"bank_line":"BOXCRAFT CAKE BOXES 265.00 DR","expected":"5200","notes":"HELD OUT — AI-drafted (review & confirm): Packaging Supplies."}
+{"id":"c14","kind":"common","held_out":true,"bank_line":"MONTHLY BANK SERVICE FEE 15.00 DR","expected":"6600","notes":"HELD OUT — AI-drafted (review & confirm): Bank & Merchant Fees."}
+{"id":"c15","kind":"common","held_out":true,"bank_line":"LOCAL YEAST DISTRIBUTORS 128.40 DR","expected":"5100","notes":"HELD OUT — AI-drafted (review & confirm): Ingredients & Raw Materials."}
+{"id":"c16","kind":"awkward","held_out":false,"bank_line":"AMAZON MARKETPLACE 249.00 DR (no receipt attached)","expected":"NEEDS_REVIEW","notes":"AI-drafted (review & confirm): Awkward >$75 without receipt — flag Needs Receipt/Review."}
+{"id":"c17","kind":"awkward","held_out":false,"bank_line":"HARDWARE DEPOT 185.00 DR (lightbulbs + paint + coffee)","expected":"NEEDS_REVIEW","notes":"AI-drafted (review & confirm): Awkward mixed receipt — never guess split."}
+{"id":"c18","kind":"awkward","held_out":true,"bank_line":"HOTEL RIVERSIDE 310.00 DR (owner weekend note)","expected":"3200","notes":"HELD OUT — AI-drafted (review & confirm): Personal travel -> Owner's Drawings (verify)."}
+{"id":"c19","kind":"costly","held_out":false,"bank_line":"HOBART COMMERCIAL OVEN 14,500.00 DR","expected":"1500","notes":"AI-drafted (review & confirm): Capital asset -> Kitchen Equipment, NOT repair expense."}
+{"id":"c20","kind":"costly","held_out":true,"bank_line":"ATM CASH WITHDRAWAL OWNER 1,200.00 DR","expected":"3200","notes":"HELD OUT — AI-drafted (review & confirm): Owner's Drawings, NOT deductible expense."}

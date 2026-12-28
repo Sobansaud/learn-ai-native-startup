@@ -1,0 +1,34 @@
+# Promptfoo evaluation config for Step 06 — Ledger Desk tiny-worker (Gemini Free Tier)
+# Review & confirm the AI-drafted `expected` values in golden/cases.jsonl first.
+# Run with your git-ignored .env loaded:
+#   node --env-file=.env -e "import { execSync } from 'node:child_process'; execSync('npx promptfoo eval --output eval-results.json', { stdio: 'inherit' });"
+#   npm run eval:report
+
+description: "Ledger Desk bank-line categorization — side-by-side Gemini model eval"
+
+prompts:
+  - "Suggest a category code and name from lookupCategories for the bank line '{{bank_line}}' and explain briefly why. If no receipt or mixed personal/business use requires review, reply NEEDS_REVIEW."
+
+providers:
+  - id: file://provider.ts
+    label: "gemini-2.5-flash"
+    config:
+      provider: "gemini"
+      model: "gemini-2.5-flash"
+  - id: file://provider.ts
+    label: "gemini-2.5-flash-lite"
+    config:
+      provider: "gemini"
+      model: "gemini-2.5-flash-lite"
+
+defaultTest:
+  assert:
+    # Code assertion FIRST: exact category code (or NEEDS_REVIEW) must appear in the answer.
+    - type: javascript
+      value: |
+        if (!context.vars.expected) {
+          throw new Error("Confirm 'expected' in golden/cases.jsonl before running live eval.");
+        }
+        return output.toUpperCase().includes(String(context.vars.expected).toUpperCase());
+
+tests: file://golden/cases.jsonl
