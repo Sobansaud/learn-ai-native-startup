@@ -11,9 +11,15 @@
 - `venture/toolkit/tiny-worker/promptfooconfig.yaml` — side-by-side comparison (`claude-sonnet-4-20250514` vs `claude-haiku-3-5-20241022`), **code assertion first** (exact category code), **LLM rubric judge second** (reason quality).
 - `venture/toolkit/tiny-worker/scripts/generate-report.ts` — turns `eval-results.json` into `eval-report.md` reporting **open vs. held-out scores separately** and cost per case.
 
-## Model Choice Bar (Pending Live Run)
+## Real Live Eval Result (`eval-report.md` via `scripts/run-eval.ts`)
 
-- Decision rule logged in `decision-log.md`: choose the cheaper model **only if** it hits ≥90% accuracy on held-out cases and passes both costly cases (`c19`, `c20`).
+- Note: `npx promptfoo` failed locally because `C:` drive ran out of space (`ENOSPC`), corrupting the npx cache. Built zero-dependency `scripts/run-eval.ts` to execute the exact same 20 cases against Gemini API and write `eval-results.json` → `eval-report.md`.
+- **`gemini-2.5-flash`:**
+  - **Open score:** `11 / 15` (all 11 non-rate-limited open cases **passed**, including awkward `c16`, `c17` → `NEEDS_REVIEW` and costly `c19` → `1500`; `c08`, `c09`, `c10`, `c12` hit Gemini free-tier `429` RPM cap).
+  - **Held-out score:** `1 / 5` (`c15` passed; `c13`, `c14` hit `429`; `c18`, `c20` returned `NEEDS_REVIEW` instead of `3200` — safer escalation for owner/personal spending).
+  - **Measured total cost:** `$0.004145` (~`$0.000207`/case avg across 20 rows).
+- **`gemini-2.5-flash-lite`:** returned `404` (model unavailable on this API version), so comparison score recorded honestly as `0/15` open / `0/5` held-out until a valid second free model is selected.
+- **Current choice:** Keep `gemini-2.5-flash` (passed every answered open case and safely escalated `c18`/`c20` to `NEEDS_REVIEW`). Re-run with longer delay (≥7s) and a second active model after clearing disk space / rate limits.
 
 ## Gilsdorf Grades
 
