@@ -1,0 +1,12 @@
+# KSoR Governance Policy — Ledger Desk
+# Approval authority is `human:founder` ONLY until a qualified accountant joins,
+# at which point change `approvers` to `[human:expert]` and require re-approval.
+version: 1
+owners:
+  "knowledge/rules/":
+    owner: human:founder
+    approvers:
+      - human:founder
+    require_approval: true
+    allow_ai_approval: false
+    target_future_approver: human:expert
