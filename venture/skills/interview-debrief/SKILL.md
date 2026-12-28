@@ -1,4 +1,4 @@
----
+git commit -m "step-04: founder and expert agent skills"---
 name: interview-debrief
 description: Turns raw, anonymized customer discovery interview notes into a structured debrief (Confirmed, Challenged, Surprised) with short quotes, the question that drew each quote, and next-time questions. Use ONLY when debriefing interview notes or call transcripts. Do NOT use for competitor teardowns, sales emails, or bookkeeping categorization.
 ---
