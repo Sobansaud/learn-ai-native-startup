@@ -1,5 +1,6 @@
 import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 import { LOOKUP_CATEGORIES_TOOL_DEF } from "./tools.ts";
 import type { ContentBlock, Message, ModelClient, ModelResponse } from "./types.ts";
 import { runTinyWorker } from "./worker.ts";
@@ -209,7 +210,12 @@ async function main() {
   console.log(`Trace written to ${outPath}`);
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+const isDirectRun =
+  process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href;
+
+if (isDirectRun) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
