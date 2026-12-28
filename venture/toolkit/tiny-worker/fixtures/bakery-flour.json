@@ -1,0 +1,39 @@
+{
+  "note": "SYNTHETIC RECORDED FIXTURE for offline unit tests (NOT a live API run). Run `npm run run:live` with your own ANTHROPIC_API_KEY to generate a real trace.json.",
+  "responses": [
+    {
+      "model": "claude-sonnet-4-20250514",
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "type": "text",
+          "text": "Let me check the bakery's chart of accounts first."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_fixture_01",
+          "name": "lookupCategories",
+          "input": { "query": "flour" }
+        }
+      ],
+      "usage": {
+        "input_tokens": 420,
+        "output_tokens": 64
+      }
+    },
+    {
+      "model": "claude-sonnet-4-20250514",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "type": "text",
+          "text": "5100 — Ingredients & Raw Materials. Flour purchased from a supplier for a bakery is a direct raw-material expense used to produce baked goods."
+        }
+      ],
+      "usage": {
+        "input_tokens": 610,
+        "output_tokens": 42
+      }
+    }
+  ]
+}
