@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ledger Desk — Prototype Prop (Synthetic Data Only)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 480px; margin: 24px auto; padding: 0 16px; background: #f8fafc; color: #0f172a; }
+    .banner { font-size: 12px; background: #fef3c7; color: #92400e; padding: 8px 12px; border-radius: 8px; margin-bottom: 16px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; margin-bottom: 12px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+    .amt { font-weight: 700; color: #b91c1c; }
+    .meta { font-size: 13px; color: #475569; margin: 4px 0 10px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 8px; }
+    button { border: 1px solid #cbd5e1; background: #fff; border-radius: 8px; padding: 8px 12px; font-size: 13px; cursor: pointer; }
+    button.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    .note { width: 100%; margin-top: 8px; padding: 8px; border: 1px solid #cbd5e1; border-radius: 8px; box-sizing: border-box; font-size: 13px; }
+    .status { font-weight: 600; padding: 12px; border-radius: 10px; background: #e2e8f0; text-align: center; }
+    .status.done { background: #dcfce7; color: #166534; }
+  </style>
+</head>
+<body>
+  <div class="banner"><strong>SYNTHETIC PROTOTYPE PROP</strong> — Made-up bakery data only. No data leaves your browser.</div>
+  <h1 style="font-size:20px;margin:0 0 6px;">3 Quick Questions — December Close</h1>
+  <p style="font-size:14px;color:#475569;margin:0 0 16px;">Tap one answer for each unclear bank line so your accountant can finish closing December.</p>
+  <div id="list"></div>
+  <div id="status" class="status">0 of 3 answered</div>
+
+  <script>
+    const ITEMS = [
+      { id: "q1", date: "2026-12-12", line: "AMAZON MARKETPLACE", amount: "$249.00", why: "No receipt attached (> $75 threshold)." },
+      { id: "q2", date: "2026-12-18", line: "HARDWARE DEPOT", amount: "$185.00", why: "Looks like shop supplies + possible personal item." },
+      { id: "q3", date: "2026-12-22", line: "ATM CASH WITHDRAWAL", amount: "$1,200.00", why: "Cash withdrawal with no vendor memo." }
+    ];
+    const CHOICES = ["Business Expense", "Owner's Drawing (Personal)", "Need to Upload Receipt"];
+    const answers = {};
+
+    function render() {
+      const list = document.getElementById("list");
+      list.innerHTML = "";
+      ITEMS.forEach((item) => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <div style="display:flex;justify-content:space-between;">
+            <strong>${item.line}</strong>
+            <span class="amt">-${item.amount}</span>
+          </div>
+          <div class="meta">${item.date} · ${item.why}</div>
+          <div class="btns"></div>
+          <input class="note" placeholder="Optional 1-line note..." value="${answers[item.id]?.note || ""}" />
+        `;
+        const btns = card.querySelector(".btns");
+        CHOICES.forEach((choice) => {
+          const b = document.createElement("button");
+          b.textContent = choice;
+          if (answers[item.id]?.choice === choice) b.className = "active";
+          b.onclick = () => {
+            answers[item.id] = { ...(answers[item.id] || {}), choice };
+            render();
+          };
+          btns.appendChild(b);
+        });
+        card.querySelector(".note").oninput = (e) => {
+          answers[item.id] = { ...(answers[item.id] || {}), note: e.target.value };
+        };
+        list.appendChild(card);
+      });
+
+      const count = ITEMS.filter((i) => answers[i.id]?.choice).length;
+      const status = document.getElementById("status");
+      if (count === ITEMS.length) {
+        status.className = "status done";
+        status.textContent = "3 of 3 answered — Ready for Qualified Accountant Review!";
+      } else {
+        status.className = "status";
+        status.textContent = `${count} of 3 answered`;
+      }
+    }
+    render();
+  </script>
+</body>
+</html>
