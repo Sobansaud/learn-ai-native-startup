@@ -1,0 +1,25 @@
+name: Ledger Desk CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Run Step 02 & 03 & 05 toolkit checks
+        run: |
+          node --experimental-strip-types venture/toolkit/cost-model/model.test.ts
+      - name: Run Product, Cross-Tenant & Red-Team suites
+        working-directory: venture/product
+        run: |
+          node --experimental-strip-types test/run-all.ts
+          node --experimental-strip-types test/steps-21-30.ts
+          node --experimental-strip-types scripts/build-screens.ts
