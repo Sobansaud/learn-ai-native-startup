@@ -1,4 +1,4 @@
-# Step 21 — Your Product as an MCP Connector (`NOTES.md`)
+git commit -m "Complete Step 21: MCP connector, evals, live /mcp & host screenshots"# Step 21 — Your Product as an MCP Connector (`NOTES.md`)
 
 **Staging URL:** https://ledger-desk-staging.cyber-plain.workers.dev
 **Done when:** Stateless `/mcp` handler reuses `src/tools/registry.ts`, computes `ask_books` totals in code, enforces Better Auth + role checks, passes prompt-injection & cross-tenant tests, and `evals/tool-selection.jsonl` has 20 test cases.
