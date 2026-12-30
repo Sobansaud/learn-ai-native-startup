@@ -23,6 +23,7 @@ export type ToolAction =
   | "list_transactions"
   | "suggest_category"
   | "ask_owner"
+  | "answer_question"
   | "record_expense"
   | "post_entries"
   | "request_approval"
@@ -36,12 +37,14 @@ export const ROLE_PERMISSIONS: Record<Role, ReadonlySet<ToolAction>> = {
     "list_transactions",
     "suggest_category",
     "ask_owner",
+    "answer_question",
     "approve_close",
   ]),
   owner: new Set([
     "list_transactions",
     "suggest_category",
     "ask_owner",
+    "answer_question",
     "record_expense",
     "post_entries",
     "request_approval",

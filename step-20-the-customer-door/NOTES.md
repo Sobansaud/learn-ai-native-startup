@@ -1,6 +1,6 @@
 # Step 20 — The Customer Door (`NOTES.md`)
 
-**Staging URL:** https://ledger-desk-staging.sore-foxtail-0c5.workers.dev
+**Staging URL:** https://ledger-desk-staging.cyber-plain.workers.dev
 **Done when:** Tenant module (`src/auth/tenant.ts`), role checks (`ROLE_PERMISSIONS`), WhatsApp webhook channel (`src/channels/whatsapp.ts`), `/api/v1/...` entrypoint (`src/index.ts`), and all cross-tenant tests pass.
 
 ## What Was Built

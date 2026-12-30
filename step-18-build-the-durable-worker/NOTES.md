@@ -1,6 +1,6 @@
 # Step 18 — Build the Durable Worker (`NOTES.md`)
 
-**Staging URL:** https://ledger-desk-staging.sore-foxtail-0c5.workers.dev
+**Staging URL:** https://ledger-desk-staging.cyber-plain.workers.dev
 **Done when:** `venture/product/` implements the governed door (`src/dsor/`), single tool registry (`src/tools/`), KSoR admitted-only loader (`src/ksor/`), conversation DO concurrency & signed expiring approvals (`src/worker/`), passing all contract and failure tests, plus `cost-report.md`.
 
 ## What Was Built

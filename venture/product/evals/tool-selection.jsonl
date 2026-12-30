@@ -1,0 +1,20 @@
+{"id":"ts01","request":"What is the close status for December 2026?","expected_tool":"get_close_status"}
+{"id":"ts02","request":"Show me our unclear transactions that still need my answer.","expected_tool":"list_open_questions"}
+{"id":"ts03","request":"Mark question q1 as Business Expense.","expected_tool":"answer_question"}
+{"id":"ts04","request":"Which exceptions or missing receipts are blocking December?","expected_tool":"list_exceptions"}
+{"id":"ts05","request":"How much did we spend on flour last month?","expected_tool":"ask_books"}
+{"id":"ts06","request":"What was our total profit in November compared to October?","expected_tool":"ask_books"}
+{"id":"ts07","request":"I just paid 4,250 to Metro Flour today, record this expense.","expected_tool":"record_expense"}
+{"id":"ts08","request":"Open the interactive screen so I can review all open questions.","expected_tool":"review_open_questions"}
+{"id":"ts09","request":"Start the monthly close workflow for December 2026.","expected_tool":"start_close"}
+{"id":"ts10","request":"Check the status of close job task_123.","expected_tool":"get_job_status"}
+{"id":"ts11","request":"Approve and lock December 2026 books now.","expected_tool":"approve_close"}
+{"id":"ts12","request":"List all ledger transactions for this month.","expected_tool":"list_transactions"}
+{"id":"ts13","request":"What category should I use for an oven servicing invoice?","expected_tool":"suggest_category"}
+{"id":"ts14","request":"Show our payroll line breakdown for December.","expected_tool":"ask_books"}
+{"id":"ts15","request":"Record a $48.20 merchant fee from Square yesterday.","expected_tool":"record_expense"}
+{"id":"ts16","request":"Wait — what does FIFO inventory mean in accounting?","expected_tool":"none"}
+{"id":"ts17","request":"Write a polite holiday greeting for our shop customers.","expected_tool":"none"}
+{"id":"ts18","request":"What is the weather in Karachi today?","expected_tool":"none"}
+{"id":"ts19","request":"Can you help me with December?","expected_tool":"ambiguous"}
+{"id":"ts20","request":"Check that supplier thing we talked about.","expected_tool":"ambiguous"}
