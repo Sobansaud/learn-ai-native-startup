@@ -29,3 +29,13 @@ One row per decision. `who decided` is one of: `founder` (me), `academy-rail`, `
 | 2026-12-30 | PMF Verdict: **Adjust and run pilot cycles** (0/2 pilots onboarded yet) | Claim PMF early; honest open verdict until 2 shops close & pay | founder | Honest evidence grading; never fabricate traction | Step 27 `pmf-verdict.md` | 2+ shops close 2 months & ≥1 pays full PKR 8,000/mo |
 | 2026-12-30 | Model Router: keep `gemini-2.5-flash` primary, add Workers AI Llama-3.3 fallback for `customer-financial` | Single hardcoded model; data-class-enforced `ModelRouter` | founder | Prevents unvetted endpoints from seeing financial records | Step 29 `platform.ts` & `model-trial.md` | Workers AI trial fails accuracy bar |
 | 2026-12-30 | Deletion policy: immediate delete for mutable stores, erase personal text + append erasure record for SSoR/DSoR | Rewrite/delete audit history; preserve structural IDs with erasure record | founder | Keeps audit integrity while honoring deletion requests | Step 30 `deletion.md` & `delete-company.ts` | Local accounting law mandates longer raw retention |
+
+## Step 31–40 Decisions
+- **Step 31 (Privacy Filter):** Chose `broad` operating point for WhatsApp/categorization/Gateway/memory (missing a staff name costs more than over-masking a rare word) and `precise` for `search_documents` ingest; 72h TTL on `privacy_placeholders`. Decided by Founder.
+- **Step 32 (Search Threshold):** Set default hybrid similarity threshold to `0.28` — prefer safe abstention + reviewer escalation over guessing on retail expense policies. Decided by Founder.
+- **Step 33 (Compliance Framework):** Targeted SOC 2 Type I + GDPR controls for accounting practice resellers; explicitly marked external pen test as an open gap. Decided by Founder.
+- **Step 34 (CI Release Gate):** Blocked production deploys if `privacy-check`, `ksor` rule check, any unit/cross-tenant suite, or connector eval fails. Decided by Founder.
+- **Step 35 (Symptom Alerts):** Alert only on customer-visible symptoms (`CLOSE_LATE_WD4`, `HIGH_ERROR_RATE`, `COST_SPIKE`) rather than raw transient retries. Decided by Founder.
+- **Step 37 (Pricing Model):** Chose **accepted-close subscription + volume band** (\$149 Starter / \$349 Growth) over per-seat pricing so shops never hesitate to add reviewers. Decided by Founder.
+- **Step 38 (Generative UI):** Restricted `show_dashboard` to 5 approved parts + 5 fixed query enums fetched server-side. Decided by Founder.
+- **Step 39 (Skills over MCP):** Shared close workflow in public skill; shop-specific chart of accounts & owner rules in private `Cache-Control: private, no-store` per-company skills. Decided by Founder.

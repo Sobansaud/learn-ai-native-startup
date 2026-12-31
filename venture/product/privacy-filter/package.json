@@ -1,0 +1,13 @@
+{
+  "name": "ledger-desk-privacy-filter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/server.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "zod": "^3.24.0"
+  }
+}
