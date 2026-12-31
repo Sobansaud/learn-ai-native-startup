@@ -1,0 +1,9 @@
+{
+  "name": "ledger-desk",
+  "version": "1.0.0",
+  "description": "Ledger Desk AI bookkeeper connector, monthly-close skill, and review commands. Free to install; paid closes run on Ledger Desk servers.",
+  "author": "Ledger Desk",
+  "skills": ["./skills/ledger-desk-monthly-close"],
+  "commands": ["./commands/close-status.md", "./commands/open-questions.md"],
+  "mcpServers": "./.mcp.json"
+}

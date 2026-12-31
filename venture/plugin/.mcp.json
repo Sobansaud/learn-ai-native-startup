@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ledger-desk": {
+      "type": "url",
+      "url": "https://ledger-desk-staging.cyber-plain.workers.dev/mcp"
+    }
+  }
+}
