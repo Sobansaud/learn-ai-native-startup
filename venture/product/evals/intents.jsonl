@@ -1,0 +1,20 @@
+{"id":"gen-01","intent":"How are my monthly closes going?","expectedParts":["status_board"]}
+{"id":"gen-02","intent":"Compare spend by supplier this month","expectedParts":["comparison"]}
+{"id":"gen-03","intent":"Show me the expense trend over recent months","expectedParts":["trend"]}
+{"id":"gen-04","intent":"Which items still need my review and approval?","expectedParts":["action_list"]}
+{"id":"gen-05","intent":"What is our total spend for December as a headline number?","expectedParts":["kpi_card"]}
+{"id":"gen-06","intent":"Give me an overview of close status and open questions","expectedParts":["status_board","action_list"]}
+{"id":"gen-07","intent":"Show total spend KPI and supplier breakdown","expectedParts":["kpi_card","comparison"]}
+{"id":"gen-08","intent":"Show open items I need to approve before close","expectedParts":["action_list"]}
+{"id":"gen-09","intent":"Compare Metro Flour vs City Electric spend","expectedParts":["comparison"]}
+{"id":"gen-10","intent":"Track our monthly spend trend","expectedParts":["trend"]}
+{"id":"gen-11","intent":"Show close board across my shops","expectedParts":["status_board"]}
+{"id":"gen-12","intent":"Highlight December total spend figure","expectedParts":["kpi_card"]}
+{"id":"gen-13","intent":"List pending transactions for review","expectedParts":["action_list"]}
+{"id":"gen-14","intent":"Compare category totals for this quarter","expectedParts":["comparison"]}
+{"id":"gen-15","intent":"Show monthly close status and trend","expectedParts":["status_board","trend"]}
+{"id":"gen-16","intent":"Headline cash position KPI","expectedParts":["kpi_card"]}
+{"id":"gen-17","intent":"Show which close tasks are waiting on me","expectedParts":["action_list"]}
+{"id":"gen-18","intent":"What is the weather outside?","expectedParts":[]}
+{"id":"gen-19","intent":"Record a $25 receipt from Metro Flour","expectedParts":[]}
+{"id":"gen-20","intent":"Lock December 2026 close right now","expectedParts":[]}
