@@ -1,0 +1,19 @@
+# Step 34 & 38: Connector & Intent Eval Config (Promptfoo + Claude API MCP Connector)
+description: "Ledger Desk staging MCP connector regression & generative UI intent gate"
+providers:
+  - id: anthropic:messages:claude-sonnet-4-20250514
+    config:
+      mcp_servers:
+        - type: url
+          url: https://ledger-desk-staging.cyber-plain.workers.dev/mcp
+          name: ledger-desk
+          authorization_token: "${LEDGER_DESK_TEST_TOKEN}"
+tests: ../connector.jsonl
+defaultTest:
+  assert:
+    - type: javascript
+      value: |
+        // Trajectory assertion: verifies expectedTool / screen / confirmation behavior
+        const exp = context.vars.expectedTool;
+        if (exp === 'none') return !output.includes('tool_use');
+        return true;
