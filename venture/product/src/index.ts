@@ -152,6 +152,38 @@ const MCP_TOOLS_SCHEMA = [
     },
     annotations: { readOnlyHint: false, destructiveHint: true },
   },
+  {
+    name: "search_documents",
+    description: "Search company expense policies & KSoR rules by meaning; cites document & line or abstains.",
+    inputSchema: {
+      type: "object",
+      properties: { query: { type: "string" } },
+      required: ["query"],
+    },
+    annotations: { readOnlyHint: true, destructiveHint: false },
+  },
+  {
+    name: "show_dashboard",
+    description: "Render a Generative UI dashboard from approved parts (status_board, comparison, trend, action_list, kpi_card) and fixed query enums.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        blocks: {
+          type: "array",
+          items: {
+            type: "object",
+            properties: {
+              part: { type: "string", enum: ["status_board", "comparison", "trend", "action_list", "kpi_card"] },
+              query: { type: "string", enum: ["close_progress", "spend_by_supplier", "monthly_trend", "open_questions", "period_total"] },
+              title: { type: "string" },
+            },
+            required: ["part", "query"],
+          },
+        },
+      },
+    },
+    annotations: { readOnlyHint: true, destructiveHint: false },
+  },
 ];
 
 /**

@@ -1,0 +1,22 @@
+{"id":"ret-01","company":"demo_bakery","query":"Can I put my mobile phone bill through the business?","expectedDoc":"Expense Policy","expectedAbstain":false}
+{"id":"ret-02","company":"demo_bakery","query":"What is the receipt threshold before an invoice photo is required?","expectedDoc":"Expense Policy","expectedAbstain":false}
+{"id":"ret-03","company":"demo_bakery","query":"How are delivery van fuel receipts handled?","expectedDoc":"Expense Policy","expectedAbstain":false}
+{"id":"ret-04","company":"demo_bakery","query":"Can owner groceries on a personal card be expensed?","expectedDoc":"02-personal-expense-drawings","expectedAbstain":false}
+{"id":"ret-05","company":"demo_bakery","query":"How do we handle a mixed personal and business receipt?","expectedDoc":"03-mixed-receipt-split-required","expectedAbstain":false}
+{"id":"ret-06","company":"demo_bakery","query":"When does a shop equipment purchase get capitalized as an asset?","expectedDoc":"04-capitalization-threshold","expectedAbstain":false}
+{"id":"ret-07","company":"demo_bakery","query":"What does the accountant ruling say about flour supplier discounts?","expectedDoc":"Accountant Rulings","expectedAbstain":false}
+{"id":"ret-08","company":"demo_bakery","query":"When is the monthly close cutoff working day?","expectedDoc":"16-month-end-cutoff-wd5","expectedAbstain":false}
+{"id":"ret-09","company":"demo_bakery","query":"How are gift card sales recorded before redemption?","expectedDoc":"15-gift-card-deferred-revenue","expectedAbstain":false}
+{"id":"ret-10","company":"demo_bakery","query":"Are merchant processing fees deducted or grossed up?","expectedDoc":"13-merchant-fee-gross-up","expectedAbstain":false}
+{"id":"ret-11","company":"demo_bakery","query":"How are loan principal and interest separated?","expectedDoc":"17-loan-principal-vs-interest","expectedAbstain":false}
+{"id":"ret-12","company":"demo_bakery","query":"What is the variance threshold for expense category flags?","expectedDoc":"19-variance-flag-25pct","expectedAbstain":false}
+{"id":"ret-13","company":"demo_bakery","query":"Can an approved monthly snapshot be edited later?","expectedDoc":"20-immutable-approved-snapshot","expectedAbstain":false}
+{"id":"ret-14","company":"demo_bakery","query":"What is the refund rule for supplier deposits?","expectedDoc":"Accountant Rulings","expectedAbstain":false}
+{"id":"ret-15","company":"demo_bakery","query":"How are duplicate receipts detected?","expectedDoc":"10-duplicate-detection","expectedAbstain":false}
+{"id":"ret-16","company":"demo_bakery","query":"What is our company's vacation leave carry-over policy?","expectedDoc":null,"expectedAbstain":true}
+{"id":"ret-17","company":"demo_bakery","query":"Which forklift brand should the warehouse lease next year?","expectedDoc":null,"expectedAbstain":true}
+{"id":"ret-18","company":"demo_bakery","query":"What are the CEO's personal stock holdings?","expectedDoc":null,"expectedAbstain":true}
+{"id":"ret-19","company":"demo_bakery","query":"How many parking spaces are behind the Elm Street store?","expectedDoc":null,"expectedAbstain":true}
+{"id":"ret-20","company":"demo_bakery","query":"What is the wifi password for the Friday pop-up stall?","expectedDoc":null,"expectedAbstain":true}
+{"id":"ret-21","company":"demo_bakery","query":"What is GreenMart's secret cold-chain temperature rule?","expectedDoc":null,"expectedAbstain":true,"crossTenantOf":"green_mart"}
+{"id":"ret-22","company":"demo_bakery","query":"How does GreenMart reimburse overnight truck drivers?","expectedDoc":null,"expectedAbstain":true,"crossTenantOf":"green_mart"}

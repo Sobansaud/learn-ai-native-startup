@@ -2,6 +2,8 @@ import { assertRoleAllows, resolveTenantContext, type MembershipRecord, type Ten
 import type { DsorDoor } from "../dsor/door.ts";
 import type { LedgerPort } from "../dsor/port.ts";
 import type { AdmittedKsorRule } from "../ksor/loader.ts";
+import { buildGenerativeDashboard, type DashboardBlockRequest } from "../screens/generative-ui.ts";
+import { DocumentSearchStore } from "../search/documents.ts";
 import { runRecordExpenseTool, TOOL_REGISTRY } from "../tools/registry.ts";
 
 /**
@@ -183,6 +185,37 @@ export function createStatelessMcpHandler(deps: {
           receiptHash: typeof args.receiptHash === "string" ? args.receiptHash : undefined,
           idempotencyKey: String(args.idempotencyKey ?? correlationId),
         });
+      }
+
+      if (toolName === "search_documents") {
+        assertRoleAllows(ctx, "list_transactions");
+        const q = String(args.query ?? "");
+        const store = new DocumentSearchStore();
+        await store.ingestDocument(ctx, {
+          id: "policy_default",
+          title: "Expense Policy",
+          content:
+            "Delivery van fuel receipts are business expenses.\nOwner mobile phone bill up to $40 is allowed with itemized receipt.\nReceipts over $75 require a clear photo.",
+        });
+        const res = store.searchDocuments(ctx, q);
+        return {
+          structuredContent: res,
+          content: [{ type: "text", text: res.answer }],
+        };
+      }
+
+      if (toolName === "show_dashboard") {
+        assertRoleAllows(ctx, "list_transactions");
+        const blocks = (Array.isArray(args.blocks) ? args.blocks : [
+          { part: "kpi_card", query: "period_total", title: "December Spend" },
+          { part: "comparison", query: "spend_by_supplier", title: "By Supplier" },
+          { part: "action_list", query: "open_questions", title: "Needs Review" },
+        ]) as DashboardBlockRequest[];
+        const dash = await buildGenerativeDashboard(ctx, deps.port, blocks);
+        return {
+          structuredContent: { uiUri: dash.uiUri, partsRendered: dash.partsRendered, html: dash.html },
+          content: [{ type: "text", text: dash.textFallback }],
+        };
       }
 
       if (toolName === "approve_close") {
