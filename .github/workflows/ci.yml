@@ -25,11 +25,13 @@ jobs:
         run: node --experimental-strip-types venture/toolkit/privacy-check.ts venture/docs
       - name: Validate KSoR admitted rules
         run: node --experimental-strip-types -e "import { loadAdmittedKsorRules } from './src/ksor/loader.ts'; const r = loadAdmittedKsorRules(); if (r.length < 20) process.exit(1); console.log('KSoR admitted:', r.length);"
-      - name: Run all product & cross-tenant & privacy & search & billing & GenUI tests
+      - name: Run all product, scorer & privacy checks
         run: |
           node --experimental-strip-types test/run-all.ts
           node --experimental-strip-types test/steps-21-30.ts
           node --experimental-strip-types test/steps-31-40.ts
+          node --experimental-strip-types test/steps-41-51.ts
+          node --experimental-strip-types ../../step-52-know-the-exam/exam/scorer/scorer.test.ts
       - name: Build MCP App screens
         run: node --experimental-strip-types scripts/build-screens.ts
       - name: Scheduled / gated connector eval (when ANTHROPIC_API_KEY is set)
