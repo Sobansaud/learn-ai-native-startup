@@ -1,0 +1,10 @@
+{
+  "name": "pcsf-f-scorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types scorer.test.ts",
+    "score": "node --experimental-strip-types index.ts score"
+  }
+}
