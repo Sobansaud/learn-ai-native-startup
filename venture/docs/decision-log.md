@@ -39,3 +39,14 @@ One row per decision. `who decided` is one of: `founder` (me), `academy-rail`, `
 - **Step 37 (Pricing Model):** Chose **accepted-close subscription + volume band** (\$149 Starter / \$349 Growth) over per-seat pricing so shops never hesitate to add reviewers. Decided by Founder.
 - **Step 38 (Generative UI):** Restricted `show_dashboard` to 5 approved parts + 5 fixed query enums fetched server-side. Decided by Founder.
 - **Step 39 (Skills over MCP):** Shared close workflow in public skill; shop-specific chart of accounts & owner rules in private `Cache-Control: private, no-store` per-company skills. Decided by Founder.
+
+## Step 41–54 Decisions
+- **Step 41 (Channel):** Chose **local accountant referrals** (+ QuickBooks marketplace after Step 45 adapter review) over paid social ads. Decided by Founder.
+- **Step 42 (Launch Gate):** Proceed to Scale (`venture/docs/launch-gate.md`); automated Monday `weekly-brief.ts`. Decided by Founder.
+- **Step 43 (Learning Rules):** Committed `learning-rules.md` (>= 5 assignments, reject `customer_doc` sources, judge != proposer) before first Dream run. Decided by Founder.
+- **Step 44 (Canary & Typed Tool):** Set canary share at **10%** with auto-rollback if accuracy drops; built zero-model `parseStandardBankStatementLine`. Decided by Founder.
+- **Step 45 (External Adapter & PPP):** Built QuickBooks Online DSoR adapter (`qbo-adapter.ts`) and set PPP pivot triggers in `venture/docs/moat.md`. Decided by Founder.
+- **Step 46 (Internal Ops Workers):** Delegated `support_triage` and `renewal_tracker` under `ledger_desk_internal` with strict SLA escalations. Decided by Founder.
+- **Step 47 (Enterprise SSO):** Bound OIDC/SAML providers strictly per `companyId` (`src/auth/sso.ts`). Decided by Founder.
+- **Step 49 (Bootstrap vs Raise):** Chose **Bootstrap** (break-even at 17 shops within runway; avoid unnecessary dilution). Decided by Founder.
+- **Step 52–54 (Exam Plan & Readiness Gate):** Prioritized Domain 4, Domain 5, Domain 7 revision; committed Part I Readiness Gate (`Mock A >= 75%`, `Mock B >= 80%`, every domain `>= 70%`, `< 180 min`) before sitting mocks. Decided by Founder.
