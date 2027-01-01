@@ -1,6 +1,7 @@
 # Step 20 — The Customer Door (`NOTES.md`)
 
 **Staging URL:** https://ledger-desk-staging.cyber-plain.workers.dev
+**Defence 3 Video Link:** https://drive.google.com/file/d/1YjaiurC9AVTWplPb2AJTGJB8jJVDjNh0/view?usp=sharing
 **Done when:** Tenant module (`src/auth/tenant.ts`), role checks (`ROLE_PERMISSIONS`), WhatsApp webhook channel (`src/channels/whatsapp.ts`), `/api/v1/...` entrypoint (`src/index.ts`), and all cross-tenant tests pass.
 
 ## What Was Built

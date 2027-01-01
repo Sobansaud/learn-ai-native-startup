@@ -1,6 +1,6 @@
 Done when: `scale-gate.md`, `three-questions` summary, 5 Universal AI Application tests, and honest `traction` summary pass all automated suites.
 
-- **Defence 7 (Demo Day):** Pending (record <= 10 min video showing live `/mcp` + WhatsApp worker, 5 tests, unit economics, moat, and next 90 days; paste link here).
+- **Defence 7 (Demo Day) Video Link:** https://drive.google.com/file/d/1lVY9mvE9v82o5Z04Sddk8t5JZDfbermg/view?usp=sharing
 - **Required Reading (`Sell the work, not the software`):** Ledger Desk sells finished, accountant-signed monthly bookkeeping closes by WD5 for independent 1–3 shop retailers at \$149/mo (Starter) / \$349/mo (Growth), shifting from raw bookkeeping software to outcome-billed accepted closes.
 
 ## Practice Questions

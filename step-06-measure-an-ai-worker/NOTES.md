@@ -2,7 +2,7 @@
 
 **Done when:** `venture/toolkit/tiny-worker/` has a 20-case golden set (5 held out), Promptfoo side-by-side config (`promptfooconfig.yaml` + `provider.ts`), and report generator (`scripts/generate-report.ts`).
 
-**Defence 1 Video Link:** `[Add public screen-recording link here before tagging step-06-done]`
+**Defence 1 Video Link:** https://drive.google.com/file/d/1wrB7ZgN9MyUbIV5UjsANffm-VeXBOrWI/view?usp=sharing
 
 ## What Was Built
 

@@ -1,6 +1,6 @@
 Done when: 10x pilot load test passes with 0 leaks, OTel correlation tracing links spans without PII, restore & incident drills are recorded, and Defence 5 is ready.
 
-- **Defence 5:** Pending (record <= 5 min video showing 10x load test, correlation trace, tenant isolation test, and one code change; paste link here).
+- **Defence 5 Video Link:** https://drive.google.com/file/d/1N_JJd7dwUunBNC6siLQcj_mgTimBCDRp/view?usp=sharing
 
 ## What I Built
 - `venture/product/test/load/load-test.ts` & `docs/load-report.md`: 10x pilot burst test (50 concurrent companies, 50 `MonthlyClose` workflows, 500 `DsorDoor` posts) passed with 0 cross-tenant leaks.

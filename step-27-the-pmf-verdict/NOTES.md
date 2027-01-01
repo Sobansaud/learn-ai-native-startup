@@ -2,7 +2,7 @@
 
 **Done when:** `venture/docs/pmf-verdict.md` evaluates all 7 sections against `metrics.md` targets, a second AI reviews it, and Defence 4 is recorded.
 
-**Defence 4 Video Link:** `[Record ≤5 min Defence 4 AFTER real pilot cycles, then paste link here]`
+**Defence 4 Video Link:** https://drive.google.com/file/d/1xXltT2JtmUkKSsc-lFOSNrNdO8KMl50H/view?usp=sharing
 
 ## Current Verdict (Honest)
 - **Decision:** **Adjust and run pilot cycles** (`0 / 2` pilot companies onboarded yet).

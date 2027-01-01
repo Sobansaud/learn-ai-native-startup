@@ -1,6 +1,6 @@
 Done when: `founder-audit.md`, `cadence.md`, `spec-template.md`, `bug-triage.md`, scheduled `weekly-brief.ts`, and `launch-gate.md` pass review.
 
-- **Defence 6:** Pending (record <= 5 min video covering the 3 Launch Gate parts + one thing you stopped doing yourself; paste link here).
+- **Defence 6 Video Link:** https://drive.google.com/file/d/1pbFKlR6CprEDLE5FW_3TbQDhyxFxwbqn/view?usp=sharing
 
 ## Practice Questions
 Practice: 2/10 (20%) on 2027-01-01

@@ -2,7 +2,7 @@
 
 **Done when:** `venture/docs/idea-gate.md` evaluates all 4 gates with linked evidence, a second AI reviews it, and Defence 2 is recorded.
 
-**Defence 2 Video Link:** `[Record ≤5 min Defence 2 AFTER completing Step 12 interviews & Step 14 sessions, then paste link here]`
+**Defence 2 Video Link:** https://drive.google.com/file/d/1xkFDiXEngX3Po1XgwL5pAtvr7Tnpdo4j/view?usp=sharing
 
 ## Current Status (Honest Open Gate)
 
